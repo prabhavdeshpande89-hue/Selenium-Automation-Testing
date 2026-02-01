@@ -12,3 +12,6 @@ __pycache__/
 
 # Reports & temp
 *.log
+
+# Large media files
+*.mp4
